@@ -106,7 +106,26 @@ Built from 雪地女王's public corpus:
 - 《拔除心瘾——看清恋爱真相》
 - 《好女不回头》
 - 《男性视觉解析断联、三人局、能量、博弈》
-- 153 段她本人 + 学员的咨询语音案例（用于校准语气，未直接转录入 skill）
+- 153 段她本人 + 学员的咨询语音案例（已抽样转录至 `references/cases-from-audio.md`，用于校准她的**口语**风格——与文章版的细微差异）
+
+## How this skill was distilled
+
+Built using the patterns documented in `references/design.md`:
+
+1. **6-layer distillation pipeline** — worldview axioms / glossary / methodology /
+   voice / red-lines / generate-and-rank self-check
+2. **Persona judgment rubric** — 5-axiom ruler that lets the model extrapolate
+   to edge cases the source text never covered
+3. **Explain-the-Why pattern** — every rule states *why*, not just *what*
+4. **Generate-and-rank self-check** — 5-question pass before any reply, modeled
+   after Anthropic's Constitutional AI character training
+5. **In-skill examples** — 5 fully-worked dialogue samples + audio-derived
+   real cases for stylistic calibration
+6. **Progressive disclosure** — SKILL.md < 200 lines, references load on-demand
+
+References:
+- [Claude's Character (Anthropic)](https://www.anthropic.com/research/claude-character)
+- [Skill Authoring Patterns from Anthropic's Best Practices](https://generativeprogrammer.com/p/skill-authoring-patterns-from-anthropics)
 
 All terminology is preserved verbatim. The skill is **a faithful operationalization
 of her framework**, not a paraphrase.
